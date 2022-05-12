@@ -12,7 +12,6 @@
 You control the Super Ace Lockheed P-38 Lightning, with its distinctive twin booms with forward-mounted engines and a single, central nacelle containing the pilot and armament.  It's a very maneuverable craft as you're about to discover.  Though small, it contains all the fire power you need to take on the entire Japanese Air Defense fleet.  It starts out each mission taking off from the deck of a U.S. aircraft carrier.  It possesses a twin guns that fire upward, ahead of the plane's flight, and they can be expanded to quad guns.  It also possesses a limited capability of performing vertical 360 degree loops through the air, making it impervious to enemy fire and contact while performing.  For all of its strengths, it only takes one hit from the enemy to bring the Super Ace down.  For all of your offensive prowess, you must constantly shift your position in the air so as to avoid taking enemy fire, or direct collisions with their craft.
 
 ===Small enemies===
-
 [[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png|link=|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points]]
 
 The small enemy air craft make up the vast majority of the fighter planes that you will encounter.  Although they have slightly different motions from one another, their general behavior is the same: Enter the scene, take a shot or two at you, and escape with their lives anyway they can.  The pilots of these crafts have no fear of flying into you either.  They will continue on their route whether you get in their way or not, and if you do, that's one chance less that you will get to complete your mission.  Generally, Gray planes generally appear at the top of the screen while green planes appear from the sides.  
@@ -42,8 +41,7 @@ As with the medium enemy, you get 100 points for each hit.
 ===Boss plane Ayako===
 [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942_Boss_Green.png|thumb|left]]
 
-You will face exactly four boss planes throughout the 32 stages of 1942.  They will appear when you have 26, 18, 10, and 2 stages remaining (the stages in 1942 count down).  The first three are green, while the final boss that appears is gray.  This plane, named the Ayako, is based on the Japanese [https://en.wikipedia.org/wiki/Nakajima_G8N Nakajima G8N] bomber used by the Imperial Japanese Navy.  The green planes spray bullets into the air in waves.  A general strategy to employ is to fire at the plane as frequently as possible, and prepare to use one of your loop maneuvers when the bullet spray begins.  If it is apparent that avoiding every bullet is impossible, execute a loop and avoid all of the bullets entirely, then immediately resume shooting.  They gray plane shoots more regularly, so the loop maneuver can't be as precisely timed.  The boss plane is a very wide target and easy to hit from nearly every position on the screen, so focus more on the Super Ace's position and dodge the bullets while constantly firing back at the boss.  Until you defeat the Ayako, you cannot advance to the next stage. The first boss is worth 20,000 points, and each boss's point value increases by 10,000 points (the final boss is worth 50,000).
-
+You will face exactly four boss planes throughout the 32 stages of 1942.  They will appear when you have 26, 18, 10, and 2 stages remaining (the stages in 1942 count down).  The first three are green, while the final boss that appears is gray.  This plane, named the Ayako, is based on the Japanese [https://en.wikipedia.org/wiki/Nakajima_G8N Nakajima G8N] bomber used by the Imperial Japanese Navy.  The green planes spray bullets into the air in waves.  A general strategy to employ is to fire at the plane as frequently as possible, and prepare to use one of your loop maneuvers when the bullet spray begins.  If it is apparent that avoiding every bullet is impossible, execute a loop and avoid all of the bullets entirely, then immediately resume shooting.  They gray plane shoots more regularly, so the loop maneuver can't be as precisely timed.  The boss plane is a very wide target and easy to hit from nearly every position on the screen, so focus more on the Super Ace's position and dodge the bullets while constantly firing back at the boss.  Until you defeat the Ayako, you cannot advance to the next stage. Each boss is worth 10,000 points.
 
 
 ==Power-Ups==
@@ -101,8 +99,8 @@ At certain intervals in every stage, a formation of red planes will fly out.  If
 * Gives 1000 points.
 * Spawns in any stage.
 |}
-===Yashichi (Not implemented!)===
 
+===Yashichi (Not implemented!)===
 [[https://cdn.wikimg.net/en/strategywiki/images/a/a9/1942_Yashichi.png|left]]
 
 The Yashichi (矢七, which translates to "seven arrows") is a mainstay in nearly every early [https://strategywiki.org/wiki/Capcom Capcom] game, and even some later ones.  It can be revealed by shooting down a small green plane that appears in one of the lower corners, and advances up to the top of the screen.  If you shoot it down, it will spin around until it explodes, leaving the Yashichi behind.  Collect it to earn 5000 bonus points.
