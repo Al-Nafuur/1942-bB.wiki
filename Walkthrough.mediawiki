@@ -8,9 +8,6 @@ From a game-play perspective, there is very little to distinguish one stage from
 | Midway || Marshall || Attu || Rabaul || Leyte || Saipan || Iwojima || Okinawa
 |}
 
-==="% and Point Up" stages===
-Stages 29, 25, 21, 17, 13, 9, 5, and 1 are referred to, by the game, as % and Point Up stages.  These stages are your opportunity to dramatically increase your score and your destruction percentage, because none of the small planes will shoot at you during these stages.  The large planes that enter the screen will still shoot, but you can remain free of the fear of getting shot by everything else, enabling you to play and shoot a little more boldly than you would otherwise.  You will be informed of these stages just as you take off from the aircraft carrier, but they begin when you have 29 stages left, and occur ever four stages thereafter.
-
 ==Staying alive==
 Racking up high scores and killing high percentages of enemy is a great way to play, but survival is the key to beating the game.  Nothing else matters if you can't keep your plane alive through the 32 increasingly grueling stages.  The following is a collection of tips that will help you keep your fighter in the air, and the quarters in your pocket.
 ===Stay away from the bottom===
