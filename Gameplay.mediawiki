@@ -2,17 +2,19 @@
 <center>[[File:1942 cpanel.jpg]]</center>
 *'''Joystick''': Use the joystick to direct the Super Ace in any one of eight directions.  You can move throughout a majority of the visible screen.
 *'''Fire''': Press the Fire button to shoot bullets from the Super Ace.  You begin the game with a double barrel gun, but you can collect a power-up that increases it to a quad-barrel gun.  If you collect the power-up that provides twin support planes, they will fire a single bullet each whenever you fire.
-*'''Loop''': Press the Loop button to perform a vertical 360 degree dive in the air.  While executing this maneuver, the Super-Ace is completely invulnerable to enemy fire.  You can only perform so many of these, however, and the stock is indicated (in the arcade version) by the red Rs in the bottom left corner of the screen.
-*'''1-2 Players''': Press to start a 1 or 2 player game.  You need to hold fire in order to resume from the continue screen. Otherwise, pressing start by itself on this screen resets progress to the beginning.
+*'''Loop''': Press the second button, the select switch or the button on the second joystick to perform a vertical 360 degree dive in the air.  While executing this maneuver, the Super-Ace is completely invulnerable to enemy fire.  You can only perform so many of these, however, and the stock is indicated by the yellow blocks in the bottom right corner of the screen.
+
 
 ==Characters==
 ===Super Ace===
-[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942%20SuperAce.png]]
+[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942_SmallGreen_Plane.png|]]
 You control the Super Ace Lockheed P-38 Lightning, with its distinctive twin booms with forward-mounted engines and a single, central nacelle containing the pilot and armament.  It's a very maneuverable craft as you're about to discover.  Though small, it contains all the fire power you need to take on the entire Japanese Air Defense fleet.  It starts out each mission taking off from the deck of a U.S. aircraft carrier.  It possesses a twin guns that fire upward, ahead of the plane's flight, and they can be expanded to quad guns.  It also possesses a limited capability of performing vertical 360 degree loops through the air, making it impervious to enemy fire and contact while performing.  For all of its strengths, it only takes one hit from the enemy to bring the Super Ace down.  For all of your offensive prowess, you must constantly shift your position in the air so as to avoid taking enemy fire, or direct collisions with their craft.
 
 The collision box for the Super Ace covers the plane.  While bullets may safely clip the forward wings without problem, a hit anywhere closer on the plane will destroy it.  As a reference, you can use the framing and propellers to visualize the hitbox. 
 
 ===Small enemies===
+
+[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942%20SuperAce.png|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points]]
 The small enemy air craft make up the vast majority of the fighter planes that you will encounter.  Although they have slightly different motions from one another, their general behavior is the same: Enter the scene, take a shot or two at you, and escape with their lives anyway they can.  The pilots of these crafts have no fear of flying into you either.  They will continue on their route whether you get in their way or not, and if you do, that's one chance less that you will get to complete your mission.  Generally, Gray planes generally appear at the top of the screen while green planes appear from the sides.  
 
 Single propeller planes have two different behaviors.  Planes that arrive from the side will circle randomly before leaving.  The planes approach from the top still have two variations.  If the gray planes come in at an angle, they will flip back, and sometimes may return for a second pass at your airplane.  If they come in straight, they will turn towards you.  
@@ -20,9 +22,7 @@ Single propeller planes have two different behaviors.  Planes that arrive from t
 Double propeller planes make more loops while they are present on the screen.  Jet fighters make fast direct attacks, swooping in with wide arcs.  
 
 Do your best to track the position of each aircraft on the screen, but be more concerned with the bullets that they shoot.  Shoot down those that you can with safety and dodge any others that would pull you into danger.
-<gallery>
-File:https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942_SmallGreen_Plane.png|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points
-</gallery>
+
 ===Mid-size enemies===
 Mid sized enemies appear far less frequently than smaller enemies, but the stretches of time between their appearance tend to be short.  In the beginning of the game, they will appear from the top of the screen, loop around once, and continue down.  After a while, they will begin appearing exclusively from the bottom of the screen.  Shortly after that, they will begin to appear in randomized packs.  For this reason, it is not safe to remain at the bottom of the screen, since you can not tell where they will appear from.  The gray planes are more resilient to your shots and travel slightly faster than the green ones.  Towards the end of the game, the planes will occasionally appear in a screen-wide formation that will require you to move to one side or the other in order to get behind them safely.  They take a number of shots to destroy and earn you 1000 or 1500 points.
 
