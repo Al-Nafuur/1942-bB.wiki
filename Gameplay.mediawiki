@@ -100,6 +100,6 @@ At certain intervals in every stage, a formation of red planes will fly out.  If
 * Gives 1000 points.
 * Spawns in any stage.
 |}
-===Yashichi===
-[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Yashichi.png|left]]
-The Yashichi (矢七, which translates to "seven arrows") is a mainstay in nearly every early [[Capcom]] game, and even some later ones.  It can be revealed by shooting down a small green plane that appears in one of the lower corners, and advances up to the top of the screen.  If you shoot it down, it will spin around until it explodes, leaving the Yashichi behind.  Collect it to earn 5000 bonus points.
+===Yashichi (Not implemented!)===
+[[https://cdn.wikimg.net/en/strategywiki/images/a/a9/1942_Yashichi.png|left]]
+The Yashichi (矢七, which translates to "seven arrows") is a mainstay in nearly every early [[https://strategywiki.org/wiki/Capcom|Capcom]] game, and even some later ones.  It can be revealed by shooting down a small green plane that appears in one of the lower corners, and advances up to the top of the screen.  If you shoot it down, it will spin around until it explodes, leaving the Yashichi behind.  Collect it to earn 5000 bonus points.
