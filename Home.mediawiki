@@ -18,3 +18,4 @@ File:1942 title.png|Title screen
 * Larger planes will appear from time to time which take more shots to shoot down.
 * A stage boss will appear at the end of four different stages which takes substantially more shots to destroy.
 
+{{ToC}}
