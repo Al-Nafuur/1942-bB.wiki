@@ -1,6 +1,6 @@
 ==Stage composition==
 From a game-play perspective, there is very little to distinguish one stage from another, except for the enemy composition.  Later stages feature more planes that take multiple shots to destroy, but every stage contains a near constant stream of smaller enemies flooding the screen.   The stages are broken up in to sets of four, with a different name for each set, as follows:
-{| {{prettytable|notwide=1|text center=1}}
+{| class="wikitable" style="margin:auto"
 ! Stages
 | 32 – 29 || 28 – 25 || 24 – 21 || 20 – 17 || 16 – 13 || 12 – 09 || 08 – 05 || 04 – 01
 |-
@@ -20,7 +20,7 @@ One mistake that novice shooter players tend to make is to monitor everything on
 ==Scoring==
 At the end of each stage a bonus is awarded for shooting down percentage and for unused loops :
 
-{| {{prettytable|notwide=1}}
+{| class="wikitable" style="margin:auto"
 ! Percentage
 | 100% || 95-99% || 90-94% || 85-89% || 80-84% || 70-79% || 60-69% || 50-59% || Under 50%
 |-
