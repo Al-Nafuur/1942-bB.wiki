@@ -15,8 +15,10 @@ The collision box for the Super Ace covers the plane.  While bullets may safely 
 ===Small enemies===
 
 <gallery>
-https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png
+https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20SuperAce.png
 </gallery>
+|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points
+
 The small enemy air craft make up the vast majority of the fighter planes that you will encounter.  Although they have slightly different motions from one another, their general behavior is the same: Enter the scene, take a shot or two at you, and escape with their lives anyway they can.  The pilots of these crafts have no fear of flying into you either.  They will continue on their route whether you get in their way or not, and if you do, that's one chance less that you will get to complete your mission.  Generally, Gray planes generally appear at the top of the screen while green planes appear from the sides.  
 
 Single propeller planes have two different behaviors.  Planes that arrive from the side will circle randomly before leaving.  The planes approach from the top still have two variations.  If the gray planes come in at an angle, they will flip back, and sometimes may return for a second pass at your airplane.  If they come in straight, they will turn towards you.  
