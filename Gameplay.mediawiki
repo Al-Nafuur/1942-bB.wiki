@@ -21,7 +21,7 @@ Double propeller planes make more loops while they are present on the screen.  J
 
 Do your best to track the position of each aircraft on the screen, but be more concerned with the bullets that they shoot.  Shoot down those that you can with safety and dodge any others that would pull you into danger.
 <gallery>
-File:1942_SmallGreen_Plane.png|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points
+File:https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942_SmallGreen_Plane.png|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points
 </gallery>
 ===Mid-size enemies===
 Mid sized enemies appear far less frequently than smaller enemies, but the stretches of time between their appearance tend to be short.  In the beginning of the game, they will appear from the top of the screen, loop around once, and continue down.  After a while, they will begin appearing exclusively from the bottom of the screen.  Shortly after that, they will begin to appear in randomized packs.  For this reason, it is not safe to remain at the bottom of the screen, since you can not tell where they will appear from.  The gray planes are more resilient to your shots and travel slightly faster than the green ones.  Towards the end of the game, the planes will occasionally appear in a screen-wide formation that will require you to move to one side or the other in order to get behind them safely.  They take a number of shots to destroy and earn you 1000 or 1500 points.
