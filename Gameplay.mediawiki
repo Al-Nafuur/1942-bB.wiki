@@ -14,7 +14,7 @@ The collision box for the Super Ace covers the plane.  While bullets may safely 
 
 ===Small enemies===
 
-[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points]]
+[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png|link=|Attacks from the topor arrives from the side, then barrel-rolls to the player. 50 points]]
 
 The small enemy air craft make up the vast majority of the fighter planes that you will encounter.  Although they have slightly different motions from one another, their general behavior is the same: Enter the scene, take a shot or two at you, and escape with their lives anyway they can.  The pilots of these crafts have no fear of flying into you either.  They will continue on their route whether you get in their way or not, and if you do, that's one chance less that you will get to complete your mission.  Generally, Gray planes generally appear at the top of the screen while green planes appear from the sides.  
 
@@ -101,5 +101,7 @@ At certain intervals in every stage, a formation of red planes will fly out.  If
 * Spawns in any stage.
 |}
 ===Yashichi (Not implemented!)===
+
 [[https://cdn.wikimg.net/en/strategywiki/images/a/a9/1942_Yashichi.png|left]]
+
 The Yashichi (矢七, which translates to "seven arrows") is a mainstay in nearly every early [[https://strategywiki.org/wiki/Capcom|Capcom]] game, and even some later ones.  It can be revealed by shooting down a small green plane that appears in one of the lower corners, and advances up to the top of the screen.  If you shoot it down, it will spin around until it explodes, leaving the Yashichi behind.  Collect it to earn 5000 bonus points.
