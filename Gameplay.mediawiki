@@ -52,18 +52,19 @@ You will face exactly four boss planes throughout the 32 stages of 1942.  They w
 At certain intervals in every stage, a formation of red planes will fly out.  If you manage to destroy every single red plane in the formation, the last plane will reveal a POW symbol.  The power-up granted by the POW symbol is determined by the stage and the color of the symbol.  Each stage has a particular unique power-up that you can collect (with the exception of extra life stages which has a secondary power-up to collect.)  If you already possess the power-up that you can earn on that stage, you will earn the 1000 point POW symbol instead.
 
 {| 
-! Color || Name || Description
+! Color !! Name !! Description
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow quad.png]]
 ! Quad Gun
 |
-* Expands adouble barrel gun to a quad barrel gun, doubling the attack width (but not damage).
+* Expands a double barrel gun to a quad barrel gun, doubling the attack width (but not damage).
+* The quad barrel gun remains active until the player loses a life.
 * Spawns in stage: 32, 28, 24, 20, 16, 12, 8, and 4.
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow crash.png]]
 ! Enemy Crash 
 |
-* Every enemy currently on the screen will be instantly destroyed.
+* The respwan tune will start to play and the player is invincible as long as the tune plays (For the most time of the next wave).
 * Spawns in stage: 31, 21, 19, 18, 11, 7, 3, and 1.
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow side.png]]
