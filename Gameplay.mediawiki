@@ -7,7 +7,7 @@
 
 ==Characters==
 ===Super Ace===
-[[File:https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20SuperAce.png|left]]
+[[File:images/1942%20SuperAce.png|left]]
 You control the Super Ace Lockheed P-38 Lightning, with its distinctive twin booms with forward-mounted engines and a single, central nacelle containing the pilot and armament.  It's a very maneuverable craft as you're about to discover.  Though small, it contains all the fire power you need to take on the entire Japanese Air Defense fleet.  It starts out each mission taking off from the deck of a U.S. aircraft carrier.  It possesses a twin guns that fire upward, ahead of the plane's flight, and they can be expanded to quad guns.  It also possesses a limited capability of performing vertical 360 degree loops through the air, making it impervious to enemy fire and contact while performing.  For all of its strengths, it only takes one hit from the enemy to bring the Super Ace down.  For all of your offensive prowess, you must constantly shift your position in the air so as to avoid taking enemy fire, or direct collisions with their craft.
 
 The collision box for the Super Ace covers the plane.  While bullets may safely clip the forward wings without problem, a hit anywhere closer on the plane will destroy it.  As a reference, you can use the framing and propellers to visualize the hitbox. 
