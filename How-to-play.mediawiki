@@ -78,21 +78,22 @@ At certain intervals in every stage, a formation of red planes will fly out.  If
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow noguns.png]]
 ! No Enemy Bullets
 |
-* Enemies that are not large planes cannot fire any bullets for a limited time.
+* Enemies cannot fire any bullets for a limited time.
 * Spawns in stage: 27, and 15.
+* Not implemented in the WIP builds (will give you 1000 bonus points instead) 
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow loop.png]]
 ! Extra Loop
 |
-* Earn one extra loop maneuver only for one stage.
-* You will lose it at the end of the stage <!-- if you don't use it at all? Y/N -->, but gives bonus points <!-- how much? --> for it.
+* Earn one extra loop maneuver.
+* You will not lose it at the end of the stage.
 * Spawns in stage: 23, 18, 17, 13, 9, and 5.
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow 1000.png]]
 ! 1000 Points
 |
 * Gives 1000 points.
-* Spawns in any stage.
+* Spawns in almost any stage.
 |}
 
 ===Yashichi (Not implemented!)===
