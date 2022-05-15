@@ -44,7 +44,7 @@ Active side fighter of the player will fly off before the boss plane appears, bu
 ==Power-Ups==
 [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 SmallRed Plane.png|left|Red planes drop a power-up if you kill the whole group. Otherwise, they're 100 points each.]]
 
-At certain intervals in every stage, a formation of red planes will fly out.  If you manage to destroy every single red plane in the formation, the last plane will reveal a POW symbol.  The power-up granted by the POW symbol is determined by the stage and the color of the symbol.  Each stage has a particular unique power-up that you can collect (with the exception of extra life stages which has a secondary power-up to collect.)  If you already possess the power-up that you can earn on that stage, you will earn the 1000 point POW symbol instead.
+At certain intervals in every stage, a formation of red planes will fly out.  If you manage to destroy every single red plane in the formation, the last plane will reveal a POW symbol.  The power-up granted by the POW symbol is determined by the stage and the color of the symbol.  Each stage has a particular unique power-up that you can collect (with the exception of extra life stages which has a secondary power-up to collect.)  If you already possess the power-up that you can earn on that stage, you will earn 1000 points instead.
 
 {| 
 ! Color !! Name !! Description
@@ -68,7 +68,7 @@ At certain intervals in every stage, a formation of red planes will fly out.  If
 * 2 fighters spawn on either side of the player, moving and firing as assistance.
 * The fighters remain active until they crash into an enemy, get hit by a bullet, or the player loses a life.
 * '''TIP:''' If they collide with a larger plane (besides boss planes), they are instantly destroyed.
-* Collecting the Side Fighters POV while having an active side fighter <!-- gives points on only 1 side fighter, and not 2? --> gives 1000 bonus points.
+* Collecting the Side Fighters POW while having an active side fighter <!-- gives points on only 1 side fighter, and not 2? --> gives 1000 bonus points.
 * Spawns in stage: 30, 26, 22, 18, 14, 10, 6, and 2.
 |-
 ! [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 Pow extra.png]]
