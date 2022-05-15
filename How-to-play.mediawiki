@@ -1,4 +1,8 @@
 ==Controls==
+[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20Controller%20Joystick.png]]
+[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20Controller%20Select.png]]
+[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20Controller%20Genesis.png]]
+
 *'''Joystick''': Use the joystick to direct the Super Ace in any one of eight directions.  You can move throughout a majority of the visible screen.
 *'''Fire''': Press the Fire button to shoot bullets from the Super Ace.  You begin the game with a double barrel gun, but you can collect a power-up that increases it to a quad-barrel gun.  If you collect the power-up that provides twin support planes, they will fire a single bullet each whenever you fire.
 *'''Loop''': Press the second button on a Sega Genesis controller (or compatible), the select switch on the VCS or the button on the second joystick to perform a vertical 360 degree dive in the air.  While executing this maneuver, the Super-Ace is completely invulnerable to enemy fire.  You can only perform so many of these, however, and the stock is indicated by the yellow blocks in the bottom right corner of the screen.
