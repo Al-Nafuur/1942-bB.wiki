@@ -11,7 +11,10 @@
 You control the Super Ace Lockheed P-38 Lightning, with its distinctive twin booms with forward-mounted engines and a single, central nacelle containing the pilot and armament.  It's a very maneuverable craft as you're about to discover.  Though small, it contains all the fire power you need to take on the entire Japanese Air Defense fleet.  It starts out each mission taking off from the deck of a U.S. aircraft carrier.  It possesses a twin guns that fire upward, ahead of the plane's flight, and they can be expanded to quad guns.  It also possesses a limited capability of performing vertical 360 degree loops through the air, making it impervious to enemy fire and contact while performing.  For all of its strengths, it only takes one hit from the enemy to bring the Super Ace down.  For all of your offensive prowess, you must constantly shift your position in the air so as to avoid taking enemy fire, or direct collisions with their craft.
 
 ===Small enemies===
-[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png|link=|Attacks from the top or arrives from the side, then barrel-rolls to the player. 50 points]]
+[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallGreen_Plane.png]]
+[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/1942_SmallDarkGreen_Plane.png]]
+
+Attacks from the top or arrives from the side, then barrel-rolls to the player. 50 points
 
 The small enemy air craft make up the vast majority of the fighter planes that you will encounter.  Although they have slightly different motions from one another, their general behavior is the same: Enter the scene, might take a shot at you, and escape with their lives anyway they can.  The pilots of these crafts have no fear of flying into you either.  They will continue on their route whether you get in their way or not, and if you do, that's one chance less that you will get to complete your mission.
 
