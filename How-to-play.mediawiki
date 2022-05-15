@@ -27,7 +27,6 @@ Even if you don't kill such enemies, you still get 100 points for each hit you l
 
 ===Large enemies===
 [[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 LargeGreen.png|thumb|left]]
-[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942 LargeGray.png|thumb|right]]
 
 These planes are the largest regular enemy that you will face, and their defense is formidable.  They will always fly on to the screen from the bottom, and move towards the top of the screen. They take 5 hits to fully destroy.  If you defeat one, you will earn 1500 points. Take them out as quickly as possible, without exposing the Super Ace to dangers presented by the smaller planes.
 
