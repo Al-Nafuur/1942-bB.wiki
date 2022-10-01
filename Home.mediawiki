@@ -23,3 +23,5 @@ Title screen
 The 1942 version for the Atari 2600 supports some extra features. On devices and emulators that support PlusROM internet functions the scores are sent online to the [https://highscore.firmaplus.de/index.php PlusROM High Score Club]. The [https://highscore.firmaplus.de/index.php?game_id=49 online high score table] can be downloaded with the ROM too. To view the HSC table the player has to move the joystick to the right on the title screen. Joystick to the right or pressing the fire button returns to the title screen.
 
 The ROM is PlusCart/UnoCart exit function compliant, which means that by pressing the joystick to the right and simultaneously pressing the reset switch on the 2600, you can exit the game and return to the Multicart menu.
+
+Setting the left difficulty switch of the 2600 to A disables the background music in the game.
