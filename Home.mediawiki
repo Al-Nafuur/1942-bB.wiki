@@ -27,5 +27,4 @@ The ROM is PlusCart/UnoCart exit function compliant, which means that by pressin
 Setting the left difficulty switch of the 2600 to "A" disables the background music in the game.
 
 ==Screenshots==
-[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/Screenshot_01.png|alt=1942 Start Screen|width=480|height=313]]
-
+<img src="https://github.com/Al-Nafuur/1942-bB/raw/main/images/Screenshot_01.png" alt="1942 Start Screen" width="480">
