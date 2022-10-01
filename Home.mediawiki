@@ -2,7 +2,7 @@
 
 1942 was picked up for distribution on several popular European home computers by Elite Systems, and was later relicensed for distribution by Encore. ASCII Corporation brought 1942 to home computers in Japan by porting the game to the MSX1 computer system, and later releasing a graphically updated version for the more capable MSX2 computer system. Capcom personnel ported the game to the [https://strategywiki.org/wiki/NES Famicom/NES] system which sold very successfully. While 1942 was not the first Capcom game to receive a sequel, it was their first game to spawn a series, including the more successful follow-up, [https://strategywiki.org/wiki/1943 1943]. 1942 has also been subsequently released on several Capcom compilation titles for many later-gen systems.
 
-[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20title.png]]
+[[https://raw.githubusercontent.com/Al-Nafuur/1942-bB/main/images/1942%20title.png|alt=1942 Title Screen]]
 
 Title screen
 
@@ -25,3 +25,7 @@ The 1942 version for the Atari 2600 supports some extra features. On devices and
 The ROM is PlusCart/UnoCart exit function compliant, which means that by pressing the joystick to the right and simultaneously pressing the reset switch on the 2600, you can exit the game and return to the Multicart menu.
 
 Setting the left difficulty switch of the 2600 to "A" disables the background music in the game.
+
+==Screenshots==
+[[https://github.com/Al-Nafuur/1942-bB/blob/main/images/Screenshot_01.png|alt=1942 Start Screen|width=480|height=313]]
+
