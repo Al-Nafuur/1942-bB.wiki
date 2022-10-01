@@ -25,6 +25,3 @@ The 1942 version for the Atari 2600 supports some extra features. On devices and
 The ROM is PlusCart/UnoCart exit function compliant, which means that by pressing the joystick to the right and simultaneously pressing the reset switch on the 2600, you can exit the game and return to the Multicart menu.
 
 Setting the left difficulty switch of the 2600 to "A" disables the background music in the game.
-
-==Screenshots==
-<img src="https://github.com/Al-Nafuur/1942-bB/raw/main/images/Screenshot_01.png" width="480" height="313" />
